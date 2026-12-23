@@ -1,0 +1,25 @@
+sort1 uses: bubble sort
+
+How do you know?: Bubble sort goes through the list
+swapping neighbors that are out of order, and it repeats
+these passes. A common version stops early if a full
+pass makes no swaps
+
+sort2 uses: merge sort
+
+How do you know?: Merge sort splits the list in half again
+and again, sorts the small pieces, and merges them back together
+in order. For 10,000 numbers, it splits about 14 times, and each
+level does about 10,000 steps of work. The order of the numbers
+doesn't change how the splitting works, so sort2 took about 0.006s
+on sorted, reversed, and random input.
+
+sort3 uses: selection sort
+
+How do you know?: Selection sort finds the smallest remaining number
+by scanning the
+whole unsorted part, then moves it into place. It doesn't stop early,
+so even a sorted list gets fully scanned on every pass. That's why
+sort3 took 0.071s on sorted input, 0.083s and 0.098s on reversed,
+and 0.073s and 0.077s on random. The sorted time is the important
+one: sorted input didn't speed sort3 up the way it did sort1
