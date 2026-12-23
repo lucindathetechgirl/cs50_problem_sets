@@ -1,0 +1,11 @@
+1. The listener's audio aura appears calm, smooth,
+and exciting based on the average energy, valence,
+and danceability values. This fits artists like
+Drake and Ed Sheeran, whose music is more mellow
+and emotional than upbeat and danceable.
+
+2. This aura may not be completely accurate because
+averages do not consider how frequently songs were played.
+A better method would consider play counts, genres, listening
+times, and changes in listening habits throughout the year.
+
